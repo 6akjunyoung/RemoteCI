@@ -1,8 +1,0 @@
-body { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; margin: 24px; }
-.card { border: 1px solid #ddd; border-radius: 12px; padding: 16px; margin: 16px 0; }
-.term { white-space: pre-wrap; background: #0b1020; color: #e6edf3; padding: 12px; border-radius: 12px; min-height: 180px; max-height: 50vh; overflow: auto; }
-.input-row { margin-top: 12px; display: flex; gap: 8px; align-items: center; }
-#prompt { min-width: 120px; color: #0ea5e9; }
-input[type="text"] { flex: 1 1 auto; padding: 8px; }
-button { padding: 8px 12px; border-radius: 8px; border: 1px solid #ddd; background: #f8f8f8; cursor: pointer; }
-button:disabled { opacity: .6; cursor: not-allowed; }

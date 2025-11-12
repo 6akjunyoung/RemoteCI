@@ -1,0 +1,15 @@
+<section class="card">
+    <h3>가이드</h3>
+    <ul>
+      <li><b>API</b>: <code>POST /exec</code> (JSON: <code>{"cmd":"...", "session":"..."}</code>)</li>
+      <li><b>세션 유지</b>: 같은 <code>session</code> 값을 쓰면 <code>cd</code>/히스토리가 유지됩니다.</li>
+      <li><b>히스토리</b>: <code>history</code> / 재실행 <code>!num</code>, <code>!!</code> 지원</li>
+      <li><b>예시 curl</b>:
+        <pre>curl -X POST http://localhost:8080/exec \
+    -H "Content-Type: application/json" \
+    -d '{"cmd":"ls -l","session":"my-session"}'</pre>
+      </li>
+      <li class="warn">보안 주의: 이 서버는 임의 명령 실행을 허용합니다. 로컬 테스트만 권장하며 외부 노출 금지!</li>
+    </ul>
+  </section>
+  

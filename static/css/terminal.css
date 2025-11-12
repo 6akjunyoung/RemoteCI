@@ -1,0 +1,21 @@
+.term {
+    white-space: pre-wrap;
+    background: #0b1020;
+    color: #e6edf3;
+    padding: 12px;
+    border-radius: 12px;
+    min-height: 180px;
+    max-height: 50vh;
+    overflow: auto;
+    line-height: 1.4;
+  }
+  
+  /* 터미널 출력 색상 */
+  .cmdline { color: #93c5fd; }   /* 내 명령줄 (하늘색) */
+  .stdout  { color: #e6edf3; }   /* 표준 출력 */
+  .stderr  { color: #fca5a5; }   /* 표준 에러 (붉은 톤) */
+  .message { color: #a7f3d0; }   /* 시스템/안내 메시지 (초록 톤) }
+  
+  #prompt { min-width: 120px; color: #0ea5e9; }
+  #inp { flex: 1 1 320px; padding: 8px; font-family: inherit; }
+  

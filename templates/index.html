@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Remote CLI - Console{% endblock %}
+{% block content %}
+  <h1>Remote CLI</h1>
+  <section class="card">
+    <h3>가이드</h3>
+    <ul>
+      <li>POST <code>/exec</code> (JSON: <code>{"cmd":"...", "session":"..."}</code>)</li>
+      <li>세션별 CWD/히스토리 유지, <code>history</code>, <code>!num</code>, <code>!!</code> 지원</li>
+    </ul>
+  </section>
+  <section class="card">
+    <div>세션 ID: <code id="sid"></code> <button id="newSession">새 세션</button></div>
+    <pre id="out" class="term" aria-live="polite"></pre>
+    <div class="input-row">
+      <span id="prompt">...</span>
+      <input id="inp" type="text" placeholder="명령 입력 (예: ls, cd test, history, !2)" />
+      <button id="run">실행</button>
+    </div>
+  </section>
+{% endblock %}
